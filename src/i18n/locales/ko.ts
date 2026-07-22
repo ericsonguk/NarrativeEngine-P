@@ -39,7 +39,7 @@ export const ko: LocalePack = {
     'header.backup.toast.failed': '백업 생성 실패',
     'header.backups.tooltip': '백업 관리자',
     'header.backups.aria': '백업 관리자 열기',
-    'header.backups.label': '백업 불러오기',
+    'header.backups.label': '백업 관리자',
     'header.character.tooltip': '케릭터',
     'header.character.aria': '케릭터 패널 열기',
     'header.character.label': '케릭터',
